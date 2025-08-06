@@ -66,6 +66,6 @@ router = APIRouter(
 def get_user(request: Request):
     container: ContainerBuilder = get_container(request)
     controller: GetUserController = container.get("GetUserController")
-    return {"id": controller.get()}
+    return controller.get()
 
 ```
