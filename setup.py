@@ -3,7 +3,7 @@ from setuptools import setup
 with open("README.md", "r") as readme:
     README = readme.read()
 
-version = "0.1.3"
+version = "0.1.4"
 
 setup(
     name="fastapi-pypendency",
@@ -19,7 +19,7 @@ setup(
     zip_safe=False,
     include_package_data=True,
     platforms="any",
-    install_requires=["pypendency>=0.5.0", "fastapi>=0.115.5"],
+    install_requires=["pypendency>=0.5.0", "fastapi>=0.164.0"],
     classifiers=[
         "Environment :: Web Environment",
         "Framework :: FastAPI",
