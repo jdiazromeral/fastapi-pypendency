@@ -5,14 +5,14 @@ verify_ssl = true
 
 [dev-packages]
 ipython = "==8.30.0"
-black = "==24.10.0"
+black = ">=26.10.1"
+twine = "*"
+pytest = "*"
+setuptools = "*"
 
 [packages]
-fastapi = "==0.115.5"
-twine = "==5.1.1"
+fastapi = ">=0.166.0"
 pypendency = "==0.5.0"
-setuptools = "*"
-pytest = "*"
 
 [requires]
 python_version = "3.13"
